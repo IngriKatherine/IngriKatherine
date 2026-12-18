@@ -16,7 +16,7 @@
 ### 🌱 &nbsp;A little about me
 
 - 🏦 **Now:** Research Analyst at the **International Monetary Fund**, Finance Department: ML classifiers for Fund program requests, the Capacity to Repay dashboard, and the SDR Currency Weight Review
-- 🎓 **M.S. Applied Economics**, George Washington University (2026, Highest Honors, Dean Award)
+- 🎓 **M.S. Applied Economics**, George Washington University (2026): **4.0 GPA**, Highest Honors, Dean Award
 - 🏈 **In progress:** competing in the Kaggle NFL Big Data Bowl 2027
 - 📍 Washington, D.C. · 🗣️ Spanish (native) and English (fluent)
 
@@ -59,16 +59,43 @@
       <code>R</code> <code>Survey weights</code> <code>Bootstrap</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗄️ <a href="https://github.com/IngriKatherine/Datawarehousing_project">ShopTrack on CouchDB vs. MySQL</a></h4>
+      A document vs. relational design for an order system: the same 500 orders in CouchDB and MySQL, compared on updates, revisions (MVCC), replication and consistency.<br><br>
+      <code>CouchDB</code> <code>MySQL</code> <code>REST</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌎 <a href="https://lmwfislac.com/">Latin Macro Watch</a></h4>
+      Automated Python pipelines (APIs and web scraping) with anomaly checks that feed the IDB's macro tracker for 26 countries. More in the section below.<br><br>
+      <code>Python</code> <code>APIs</code> <code>Web scraping</code>
+    </td>
+  </tr>
 </table>
 
-<sub>Also: <a href="https://github.com/IngriKatherine/Datawarehousing_project">ShopTrack on CouchDB vs. MySQL</a>, a document vs. relational design for an order system.</sub>
 
-### 📜 &nbsp;Research
 
-- Alviarez, V., Pedroni, P., Powell, A. and **Quevedo, I. K.** (2025). *International versus Domestic Shocks and Pass-Through to Country Prices: A Heterogeneous VAR Approach.* IDB Working Paper. [doi:10.18235/0013406](http://dx.doi.org/10.18235/0013406)
+### 📜 &nbsp;Peer-Reviewed Research
+
 - Arango, L. E. and **Quevedo, I. K.** (2024). *Credit constraints in Colombia: evidence from the use of credit cards among low- and middle-income individuals.* International Journal of Emerging Markets, 19(10), 2991–3010. [doi:10.1108/IJOEM-08-2021-1241](https://doi.org/10.1108/IJOEM-08-2021-1241)
 
+### 📝 &nbsp;Working papers and policy reports
+
+- Alviarez, V., Pedroni, P., Powell, A. and **Quevedo, I. K.** (2025). *International versus Domestic Shocks and Pass-Through to Country Prices: A Heterogeneous VAR Approach.* IDB Working Paper. [doi:10.18235/0013406](http://dx.doi.org/10.18235/0013406)
+- Hernández, H. M., Herrera-Idárraga, P. and **Quevedo, I. K.** (2022). *Infraestructura física del cuidado en Colombia: una aproximación cuantitativa a la relación entre el acceso al agua y el uso del tiempo.* Informe Quanta, Cuidado y Género. [PDF](https://cuidadoygenero.org/wp-content/uploads/2022/05/Infraestructura-cuidado.pdf)
+- Hernández, H. M., Herrera-Idárraga, P. and **Quevedo, I. K.** (2022). *El sector del cuidado remunerado en las principales ciudades de Colombia.* Informe Quanta, Cuidado y Género. [PDF](https://cuidadoygenero.org/wp-content/uploads/2022/04/Cuidado-remunerado-ciudades.pdf)
+- **Quevedo, I. K.**, Herrera-Idárraga, P. and Hernández, H. M. (2021). *Condiciones laborales de las y los trabajadores del cuidado en Colombia.* Informe Quanta, Cuidado y Género. [PDF](https://cuidadoygenero.org/wp-content/uploads/2021/10/Condiciones-laborales.pdf)
+
 More on my [website](https://ingrikatherine.github.io/publications/).
+
+### 🌎 &nbsp;Latin Macro Watch
+
+From 2024 to 2025 I was the project developer of [**Latin Macro Watch**](https://lmwfislac.com/), an Inter-American Development Bank project that tracks macroeconomic data for Latin America and the Caribbean.
+
+- Managed the project across **26 member countries**: databases, website and team workflows
+- Built **automated Python pipelines** (APIs and web scraping) to ingest, clean and validate cross-country macro data
+- Added **anomaly detection** checks that cut manual errors before each update
+- Expanded the IDB's **Numbers for Development** data portal
 
 ### 🏡 &nbsp;Where I've worked
 
