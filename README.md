@@ -77,11 +77,11 @@
 
 ### 📜 &nbsp;Peer-Reviewed Research
 
+- Alviarez, V., Pedroni, P., Powell, A. and **Quevedo, I. K.** (2025). *International versus Domestic Shocks and Pass-Through to Country Prices: A Heterogeneous VAR Approach.* IDB Working Paper. [doi:10.18235/0013406](http://dx.doi.org/10.18235/0013406)
 - Arango, L. E. and **Quevedo, I. K.** (2024). *Credit constraints in Colombia: evidence from the use of credit cards among low- and middle-income individuals.* International Journal of Emerging Markets, 19(10), 2991–3010. [doi:10.1108/IJOEM-08-2021-1241](https://doi.org/10.1108/IJOEM-08-2021-1241)
 
-### 📝 &nbsp;Working papers and policy reports
+### 📝 &nbsp;Policy reports
 
-- Alviarez, V., Pedroni, P., Powell, A. and **Quevedo, I. K.** (2025). *International versus Domestic Shocks and Pass-Through to Country Prices: A Heterogeneous VAR Approach.* IDB Working Paper. [doi:10.18235/0013406](http://dx.doi.org/10.18235/0013406)
 - Hernández, H. M., Herrera-Idárraga, P. and **Quevedo, I. K.** (2022). *Infraestructura física del cuidado en Colombia: una aproximación cuantitativa a la relación entre el acceso al agua y el uso del tiempo.* Informe Quanta, Cuidado y Género. [PDF](https://cuidadoygenero.org/wp-content/uploads/2022/05/Infraestructura-cuidado.pdf)
 - Hernández, H. M., Herrera-Idárraga, P. and **Quevedo, I. K.** (2022). *El sector del cuidado remunerado en las principales ciudades de Colombia.* Informe Quanta, Cuidado y Género. [PDF](https://cuidadoygenero.org/wp-content/uploads/2022/04/Cuidado-remunerado-ciudades.pdf)
 - **Quevedo, I. K.**, Herrera-Idárraga, P. and Hernández, H. M. (2021). *Condiciones laborales de las y los trabajadores del cuidado en Colombia.* Informe Quanta, Cuidado y Género. [PDF](https://cuidadoygenero.org/wp-content/uploads/2021/10/Condiciones-laborales.pdf)
