@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="A hand-drawn countryside of rolling hills, a round tree and a small cottage under a soft sky, with the title Ingri Katherine Quevedo Rocha" src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.jpg">
+  <img alt="An anime-style painted landscape: towering summer clouds over a grassy field with a lone tree and a utility pole, with the title Ingri Katherine Quevedo Rocha" src="assets/banner-day.jpg" width="100%">
 </picture>
 
 <p align="center">
@@ -96,4 +96,4 @@ More on my [website](https://ingrikatherine.github.io/publications/).
   <img src="https://img.shields.io/badge/LaTeX-4F7F8F?style=flat-square&logo=latex&logoColor=white" alt="LaTeX">
 </p>
 
-<img src="assets/grass.svg" width="100%" height="24" alt="">
+<img src="assets/grass.svg" width="100%" height="34" alt="">
